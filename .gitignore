@@ -1,0 +1,27 @@
+# Dependências
+node_modules/
+**/node_modules/
+
+# Banco de dados local
+backend/data/
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Build do frontend
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
